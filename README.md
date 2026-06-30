@@ -1,5 +1,5 @@
-# 💫 About Me:
-Soy Docente, tanto del área de Matemática de nivel de bachillerato y en el área de Informática.<br>Actualmente actualizándome para impartir mejor los módulos de la especilalidad de Desarrollo de Software
+# 💫 Acerca de mi:
+Soy Docente, tanto del área de Matemática de nivel de bachillerato y en el área de Informática.<br>Actualmente actualizándome para impartir mejor los módulos de la especilalidad de Desarrollo de Software. Cuento con años de experiencia en el area de eleectrónica , pero me considero un iniciado en el campo de la programacion.
 
 
 ## 🌐 Socials:
